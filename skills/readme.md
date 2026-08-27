@@ -1,0 +1,1 @@
+skill 也是 prompt，记录用过的好用 SKILL 和自定义 SKILL。更多的还是在项目 ai-how-to-use。
